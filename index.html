@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금융공기업 청년인턴 공고</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0969da">
+<meta name="robots" content="noindex, nofollow">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2328;--sub:#646a73;--line:#e3e3df;
+--open:#1a7f37;--soon:#cf222e;--up:#0969da;--closed:#8c959f;--unk:#9a6700}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:14px;line-height:1.5}
+.wrap{max-width:1200px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}.meta{color:var(--sub);margin:0 0 16px;font-size:13px}
+.banner{background:#fff8c5;border:1px solid #d4a72c;border-radius:8px;padding:10px 14px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card .n{font-size:24px;font-weight:700}.card .l{color:var(--sub);font-size:12px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+select,input[type=search]{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit}
+input[type=search]{min-width:200px;flex:1}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f0f0ec;font-size:12px;color:var(--sub);font-weight:600}
+tr.closed td{color:var(--closed)}td.num{text-align:right}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;color:#fff;white-space:nowrap}
+.b-open{background:var(--open)}.b-soon{background:var(--soon)}.b-upcoming{background:var(--up)}
+.b-closed{background:var(--closed)}.b-unknown{background:var(--unk)}
+.new{color:var(--soon);font-size:11px;font-weight:700;margin-left:4px}
+.type{font-weight:600}.src{color:var(--sub);font-size:11px;display:block}
+a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}
+.sum{font-size:13px;color:#3d434a;max-width:360px}.warn{color:var(--soon);font-weight:600}
+.empty{padding:24px;text-align:center;color:var(--sub)}
+details.qc{margin-top:20px;overflow-x:auto}details.qc table{margin-top:8px}
+footer{margin-top:20px;color:var(--sub);font-size:12px}footer p{margin:2px 0}
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.refresh{flex:none;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+/* ---- 휴대폰 화면: 표를 카드 목록으로 바꿔 보여준다 ---- */
+@media(max-width:760px){
+.wrap{padding:14px 12px 40px}h1{font-size:19px}.meta{font-size:12px}
+.cards{grid-template-columns:repeat(2,1fr);gap:8px}.card{padding:10px 12px}.card .n{font-size:20px}
+.filters select{flex:1 1 30%;min-width:0;font-size:13px;padding:8px 6px}
+.filters input[type=search]{flex:1 1 100%;min-width:0}.filters label{font-size:13px}
+table.board,table.board tbody{display:block;border:none;background:none}
+table.board thead{display:none}
+table.board tr{display:flex;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;margin-bottom:10px;padding:12px 14px}
+table.board td{display:block;width:100%;border:none;padding:0}
+td.c-status{order:1;width:auto !important;margin-right:8px}
+td.c-type{order:2;width:auto !important}td.c-type .type{font-size:13px}td.c-type .src{display:inline;margin-left:4px}
+td.c-inst{order:3;margin-top:8px;font-size:12.5px;color:var(--sub)}
+td.c-title{order:4}td.c-title a{font-size:15.5px;font-weight:600;line-height:1.4}
+td.c-region,td.c-period{font-size:12.5px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+td.c-region{order:5;margin-top:6px}td.c-period{order:6}
+td.c-region:before{content:"근무지  "}td.c-period:before{content:"접수  "}
+td.c-sum{order:7;max-width:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+td.c-sum .sumtxt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+tr.open td.c-sum .sumtxt{display:block}tr.open td.c-region{white-space:normal}
+.tap{display:block;color:var(--up);font-size:12px;margin-top:4px}tr.open .tap{display:none}
+}
+@media(min-width:761px){.tap{display:none}}
+</style></head><body><div class="wrap">
+<div class="topbar"><h1>금융공기업 청년인턴 공고</h1>
+<button class="refresh" onclick="location.reload()">새로고침</button></div>
+<p class="meta" id="meta"></p>
+<div id="banner"></div>
+<section class="cards" id="cards"></section>
+<section class="filters">
+<select id="f-status"><option value="">전체 상태</option><option value="open">접수중</option>
+<option value="soon">마감임박</option><option value="upcoming">접수예정</option>
+<option value="closed">마감</option><option value="unknown">마감일 미정</option></select>
+<select id="f-type"><option value="">전체 유형</option><option value="체험형">체험형</option>
+<option value="채용형">채용형</option><option value="미상">유형 미상·미표기</option></select>
+<select id="f-inst"><option value="">전체 기관</option></select>
+<input id="f-q" type="search" placeholder="제목·기관 검색">
+<label><input type="checkbox" id="f-hide" checked> 마감 공고 숨기기</label>
+</section>
+<table class="board"><thead><tr><th>상태</th><th>기관</th><th>공고</th><th>인턴 유형</th>
+<th>근무지</th><th>접수기간</th><th>AI 요약</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<div class="empty" id="empty" hidden>조건에 맞는 공고가 없습니다.</div>
+<details class="qc"><summary>데이터 품질 점검 기록 (이번 실행)</summary>
+<table><thead><tr><th>단계</th><th>건수</th><th>설명</th></tr></thead><tbody>
+<tr><td>원본 수집 행</td><td class='num'>1004</td><td>접수중 + 최근 공고 (두 요청 결과를 합친 것)</td></tr>
+<tr><td>공고번호 결측 제거</td><td class='num'>0</td><td>recrutPblntSn 없음</td></tr>
+<tr><td>중복 공고 제거</td><td class='num'>4</td><td>같은 공고번호는 1건만 유지</td></tr>
+<tr><td>제목·기관명 결측 제거</td><td class='num'>0</td><td>게시판에 표시할 수 없는 행</td></tr>
+<tr><td>날짜 형식 오류</td><td class='num'>0</td><td>값은 있으나 날짜로 읽을 수 없음 → 결측 처리</td></tr>
+<tr><td>이상 날짜 → 결측 처리</td><td class='num'>0</td><td>2015년 이전 또는 2년 이상 미래</td></tr>
+<tr><td>마감일 &lt; 시작일 (표시 후 유지)</td><td class='num'>0</td><td>공고 입력 오류 가능성</td></tr>
+<tr><td>마감일 미정 (유지)</td><td class='num'>0</td><td>상시채용 가능성 → '마감일 미정' 상태로 표시</td></tr>
+<tr><td>코드표에 없는 근무지 코드 포함</td><td class='num'>0</td><td>코드 정의서 v1.2에도, 추정 코드표에도 없는 코드 → '기타(코드)'로 표시</td></tr>
+<tr><td>추정 근무지 코드 포함 (R3027 등)</td><td class='num'>25</td><td>정의서에 없음 → 통합특별시 출범 시점과 사용 패턴으로 '전남광주(추정)' 표시</td></tr>
+<tr><td>코드표에 없는 고용형태 코드 포함</td><td class='num'>0</td><td>코드 정의서 v1.2에 없는 코드 → '기타(코드)'로 표시</td></tr>
+<tr><td>정제 후 금융 분야 공고</td><td class='num'>1000</td><td></td></tr>
+<tr><td>청년인턴 공고 (최근 1년)</td><td class='num'>42</td><td></td></tr>
+<tr><td>  - 체험형</td><td class='num'>41</td><td>체험형+채용형 동시 모집은 양쪽에 모두 집계</td></tr>
+<tr><td>  - 채용형</td><td class='num'>1</td><td></td></tr>
+<tr><td>  - 유형 미상·미표기</td><td class='num'>0</td><td></td></tr>
+<tr><td>코드와 제목의 유형 불일치</td><td class='num'>0</td><td>고용형태 코드 기준으로 표시</td></tr>
+<tr><td>AI 마감일 검증 불일치</td><td class='num'>0</td><td>AI 요약에 ⚠ 표시</td></tr>
+<tr><td>AI 유형 검증 불일치</td><td class='num'>0</td><td>최종 유형은 원본 데이터 기준 유지</td></tr>
+<tr><td>현재 접수중 (마감임박 포함)</td><td class='num'>0</td><td>2026-12-05 기준</td></tr>
+</tbody></table></details>
+<footer>
+<p>· 상태는 이 페이지를 <b>연 시각</b> 기준으로 다시 계산됩니다. 마감일은 당일 23:59 기준이므로 실제 마감 시각은 공고문에서 꼭 확인하세요.</p>
+<p>· 인턴 유형은 고용형태 코드 → 공고 제목 → AI 추정 순으로 정합니다. ⚠ 표시는 AI 요약이 원본 데이터와 어긋난 공고입니다.</p>
+<p>· 출처: 재정경제부 공공기관 채용정보 조회서비스(잡알리오), 공공데이터포털. 요약: Google Gemini.</p>
+</footer>
+</div>
+<script>
+const DATA = [{"id":"307760","inst":"예금보험공사","title":"예금보험공사 제28기 동계 대학생인턴 모집 안내","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무","start":"2026-11-06","end":"2026-11-20","url":"https://job.alio.go.kr/recruitview.do?idx=307760","summary":"예금보험공사 제28기 동계 대학생인턴을 모집하며, 지원자격은 대학교 2~4학년생(수료 포함) 및 석사 1~2학년차 등으로 채용 확정 후 즉시 근무 가능한 자입니다. 근무지는 서울이며, 자세한 전형 절차에 대한 정보는 본 공고에 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-11-06"},{"id":"306355","inst":"중소기업은행","title":"2027년 동계 IBK기업은행 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남광주(추정), 경북, 경남, 제주","ncs":"금융.보험,정보통신","start":"2026-10-27","end":"2026-11-16","url":"https://job.alio.go.kr/recruitview.do?idx=306355","summary":"지원자격은 만 19세 이상 만 34세 이하의 청년으로 학력 및 전공 제한은 없으나, IBK기업은행 청년인턴 근무 경험이 없어야 합니다. 근무기간과 전형 절차에 대한 정보는 공고 정보에 부족하여 기재할 수 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-10-27"},{"id":"306440","inst":"기술보증기금","title":"2026년 하반기 기술보증기금 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 인천, 전남광주(추정), 경북","ncs":"금융.보험","start":"2026-10-28","end":"2026-11-12","url":"https://job.alio.go.kr/recruitview.do?idx=306440","summary":"입사지원서 마감일 기준 청년, 학력 및 전공 제한 없는 블라인드 채용으로 진행되며 채용 확정 후 즉시 근무 가능한 자를 대상으로 합니다. 금융·보험 직무 분야를 모집하며 서울, 부산, 인천, 경북 등에서 근무하게 됩니다. 전형 절차에 대한 정보는 공고에 기재되어 있지 않습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-10-28"},{"id":"306106","inst":"한국재정정보원","title":"한국재정정보원 2026년도 제5차 채용(정규직, 체험형 청년인턴)","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 대전, 세종, 경기, 강원, 전남광주(추정)","ncs":"사업관리,경영.회계.사무,연구","start":"2026-10-16","end":"2026-11-02","url":"https://job.alio.go.kr/recruitview.do?idx=306106","summary":"임용일부터 즉시 근무가 가능한 자 등을 대상으로 정규직 및 체험형 청년인턴을 모집합니다. 접수기간은 2026년 10월 16일부터 11월 2일까지이며, 전 분야별 중복지원은 불가합니다. 자세한 지원자격 및 전형 절차는 첨부파일의 채용공고문을 참조해야 합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-10-16"},{"id":"305968","inst":"한국수출입은행","title":"한국수출입은행 2026년 하반기 장애인 청년인턴 채용","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산","ncs":"경영.회계.사무","start":"2026-10-13","end":"2026-10-27","url":"https://job.alio.go.kr/recruitview.do?idx=305968","summary":"지원자격은 장애인고용촉진 및 직업재활법에 의한 장애인, 학력 제한 없음, '26. 12. 1자 기준 만 34세 이하인 청년 등으로 구성되어 있습니다. 근무기간에 대한 정보는 본 공고에 적혀 있지 않습니다. 전형에 대한 정보 역시 본 공고에 적혀 있지 않아 정보가 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-10-13"},{"id":"305720","inst":"한국자산관리공사","title":"2026년도 한국자산관리공사 체험형 인턴(2차) 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 대전, 경기, 강원, 충북, 충남, 전북, 전남광주(추정), 경북, 경남","ncs":"경영.회계.사무,금융.보험,영업판매,건설","start":"2026-10-02","end":"2026-10-16","url":"https://job.alio.go.kr/recruitview.do?idx=305720","summary":"학력, 전공, 어학 등의 제한은 없으나 연령, 결격사유, 한국자산관리공사 체험형 인턴 근무 경험 여부 등 공통 및 전형별 지원자격을 충족해야 합니다. 접수기간은 2026년 10월 2일부터 2026년 10월 16일까지입니다. 근무지는 서울, 부산, 대구, 인천, 대전, 경기, 강원, 충북, 충남, 전북, R3027, 경북, 경남이며 직무분야는 경영·회계·사무, 금융·보험, 영업판매, 건설입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-10-02"},{"id":"305180","inst":"한국무역보험공사","title":"한국무역보험공사 2026년 하반기 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 경기","ncs":"경영.회계.사무,금융.보험","start":"2026-09-23","end":"2026-10-07","url":"https://job.alio.go.kr/recruitview.do?idx=305180","summary":"학력, 성별, 전공 제한 없이 18세 이상 34세 이하의 지원이 가능하며 공사 체험형 청년인턴 근무 경험이 없어야 합니다. 근무지는 서울, 부산, 대구, 인천, 경기이며 2026년 12월부터 전일 근무가 가능해야 합니다. 상세 전형 절차에 대한 정보는 부족하여 공고 원문을 참고해야 합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-09-23"},{"id":"305413","inst":"농업정책보험금융원","title":"농업정책보험금융원 신규직원 채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무,금융.보험,정보통신","start":"2026-09-21","end":"2026-10-06","url":"https://job.alio.go.kr/recruitview.do?idx=305413","summary":"농업정책보험금융원에서 체험형 청년인턴 등을 포함한 신규직원을 채용합니다. 지원자격은 대한민국 국적자, 임용 예정일 근무 가능자 등으로 직무별 세부요건이 다르며, 체험형 청년인턴은 만 15세 이상 만 34세 이하의 미취업 청년이 대상입니다. 접수기간은 2026년 9월 21일부터 10월 6일까지입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-09-21"},{"id":"305144","inst":"한국조폐공사","title":"2027년도 한국조폐공사 신입직원(채용형인턴) 채용공고","type":"채용형","type_source":"고용형태 코드","region":"서울, 대전, 충남, 경북","ncs":"사업관리,경영.회계.사무,문화.예술.디자인.방송,영업판매,기계,화학,전기.전자,정보통신,인쇄.목재.가구.공예,환경.에너지.안전,농림어업,연구","start":"2026-09-18","end":"2026-10-02","url":"https://job.alio.go.kr/recruitview.do?idx=305144","summary":"성별·연령 제한 없이 지원 가능하며 임용 즉시 업무 종사 및 근무지 근무가 가능해야 합니다. 일반분야, 연구분야 등 모집단위별로 학력, 전공, 장애, 보훈 등의 자격 요건이 상이합니다. 정보가 부족하여 근무기간 및 전형 절차는 공고에 기재되지 않았습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-09-18"},{"id":"304680","inst":"한국산업은행","title":"한국산업은행 2026년 3차 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남광주(추정), 경북, 경남","ncs":"금융.보험","start":"2026-09-08","end":"2026-09-22","url":"https://job.alio.go.kr/recruitview.do?idx=304680","summary":"지원자격은 만 34세 이하인 자 등으로 학력 및 전공 제한은 없으며 당행 인턴 근무 경험이 없어야 합니다. 근무기간과 전형에 대한 상세 정보는 부족하여 알 수 없습니다. 자세한 지원자격 및 장애인 부분 자격은 공고 본문을 참고하시기 바랍니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-09-08"},{"id":"303960","inst":"(재)우체국금융개발원","title":"우체국금융개발원 2026년 7차(장애인 제한경쟁(헬스키퍼, 청년인턴))공개채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 전남광주(추정)","ncs":"경영.회계.사무,보건.의료","start":"2026-08-19","end":"2026-09-02","url":"https://job.alio.go.kr/recruitview.do?idx=303960","summary":"우체국금융개발원 장애인 제한경쟁(헬스키퍼, 청년인턴) 공개채용으로, 지원자격은 임용일 기준 연령 및 장애인 기준을 충족해야 합니다. 근무기간은 2026년 10월 12일부터 2027년 10월 31일까지이며, 인턴 수행 기간 종료 후 정규직 전환 계획은 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-08-19"},{"id":"303728","inst":"신용보증재단중앙회","title":"2026년 무기계약직(안전관리) 및 청년인턴(체험형) 채용안내","type":"체험형","type_source":"고용형태 코드","region":"세종","ncs":"경영.회계.사무,금융.보험,법률.경찰.소방.교도.국방,환경.에너지.안전","start":"2026-08-11","end":"2026-08-26","url":"https://job.alio.go.kr/recruitview.do?idx=303728","summary":"신용보증재단중앙회에서 2026년 청년인턴(체험형) 등을 채용합니다. 학력, 연령, 성별, 전공 제한은 없으나 기관의 청년인턴 근무경험이 없는 자여야 하며, 임용예정일인 2026년 10월 1일부터 근무 가능해야 합니다. 접수기간은 2026년 8월 11일부터 8월 26일까지입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-08-11"},{"id":"302922","inst":"한국벤처투자","title":"2026년 2차 한국벤처투자 채용 공고(체험형 청년인턴(일반))","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무","start":"2026-07-27","end":"2026-08-12","url":"https://job.alio.go.kr/recruitview.do?idx=302922","summary":"지원자격은 만 34세 이하의 청년, 채용 확정 후 즉시 근무 가능한 자, 미취업자 등으로 제한됩니다. 근무기간 중 학업 병행은 불가하며 전일 근무해야 합니다. 전형 절차나 상세 근무기간에 대한 정보는 공고 내용에 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-07-27"},{"id":"302489","inst":"신용보증기금","title":"2026년도 하반기 신용보증기금 체험형 청년인턴 채용","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남","ncs":"금융.보험","start":"2026-07-09","end":"2026-07-23","url":"https://job.alio.go.kr/recruitview.do?idx=302489","summary":"학력, 성별, 전공 제한 없이 만 18세 이상 ~ 34세 이하인 자를 대상으로 신용보증기금 청년인턴을 채용합니다. 채용일인 2026년 9월 17일(예정)부터 근무 본부점에서 출퇴근이 가능해야 하며, 신용보증기금 청년인턴 근무경험자는 지원이 불가합니다. 자세한 전형 절차 등의 정보는 부족하여 원문 공고를 확인해야 합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-07-09"},{"id":"302510","inst":"서민금융진흥원","title":"2026년 서민금융진흥원 체험형 청년인턴 채용","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무,금융.보험,법률.경찰.소방.교도.국방","start":"2026-07-08","end":"2026-07-22","url":"https://job.alio.go.kr/recruitview.do?idx=302510","summary":"학력·전공·성별 제한 없이 만15세 이상 만34세 이하의 청년을 대상으로 지원 자격을 부여하며, 근무경험이 없고 결격사유가 없는 자가 지원할 수 있습니다. 접수기간은 2026-07-08부터 2026-07-22까지이며, 채용 확정 후 2026년 9월 1일부터 즉시 근무 가능한 자여야 합니다. 전형 절차에 대한 상세 정보는 본 공고에 기재되어 있지 않습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-07-08"},{"id":"302380","inst":"한국주택금융공사","title":"2026년도 하반기 체험형 인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남, 제주","ncs":"금융.보험","start":"2026-07-07","end":"2026-07-21","url":"https://job.alio.go.kr/recruitview.do?idx=302380","summary":"만 15세 이상 만 34세 이하의 청년을 대상으로 전국 근무지에서 근무할 체험형 인턴을 모집합니다. 지원 자격은 공고에 명시된 연령, 근무 가능 여부, 채용금지자 해당 여부 등을 충족해야 합니다. 자세한 전형 및 근무 기간은 첨부된 채용공고문을 참고하시기 바랍니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-07-07"},{"id":"302181","inst":"한국재정정보원","title":"한국재정정보원 2026년도 제4차 채용(정규직, 기간제근로자, 체험형 청년인턴)","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 광주, 대전, 세종, 경기, 강원","ncs":"경영.회계.사무,교육.자연.사회과학,연구","start":"2026-06-30","end":"2026-07-15","url":"https://job.alio.go.kr/recruitview.do?idx=302181","summary":"한국재정정보원에서 체험형 청년인턴을 포함한 2026년도 제4차 채용을 진행하며, 접수기간은 2026년 6월 30일부터 2026년 7월 15일까지다. 지원자격은 임용일 즉시 근무 가능자, 연령 및 병역, 결격사유 등의 공통기준을 충족해야 하며, 상세한 자격 및 전형 정보는 첨부파일의 채용공고문을 참조해야 한다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-06-30"},{"id":"301988","inst":"한국산업은행","title":"한국산업은행 2026년 2차 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남","ncs":"금융.보험","start":"2026-06-25","end":"2026-07-09","url":"https://job.alio.go.kr/recruitview.do?idx=301988","summary":"만 34세 이하의 청년을 대상으로 하는 한국산업은행 2026년 2차 청년인턴 채용입니다. 학력 및 전공 제한은 없으나 당행 인턴 근무 경험이 없어야 하며 계약기간 중 전일 근무가 가능해야 합니다. 접수기간은 2026년 6월 25일부터 7월 9일까지입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-06-25"},{"id":"305412","inst":"농업정책보험금융원","title":"농업정책보험금융원 신규직원 채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무,금융.보험","start":"2026-06-16","end":"2026-07-01","url":"https://job.alio.go.kr/recruitview.do?idx=305412","summary":"농업정책보험금융원에서 청년인턴(체험형) 신규직원을 채용하며 접수기간은 2026년 6월 16일부터 2026년 7월 1일까지입니다. 지원자격은 대한민국 국적자, 연령 기준을 충족하는 청년 등으로 상세 자격요건이 규정되어 있습니다. 근무지 등 기타 전형에 대한 정보는 공고 내용에 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-06-16"},{"id":"301415","inst":"주택도시보증공사","title":"2026년 하반기 주택도시보증공사 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 경기, 강원, 충북, 전북, 경남","ncs":"경영.회계.사무,금융.보험","start":"2026-06-08","end":"2026-06-22","url":"https://job.alio.go.kr/recruitview.do?idx=301415","summary":"지원자격은 만 15세 이상 만 34세 이하인 청년(제대군인 연령 상한 적용) 등으로 공사 인사규정 결격사유가 없고 입사예정일 이후 즉시 근무 가능해야 합니다. 근무지는 서울, 부산, 대구, 인천, 광주, 대전, 경기, 강원, 충북, 전북, 경남이며, 전형 및 근무기간에 대한 상세 정보는 정보가 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-06-08"},{"id":"301283","inst":"신용보증재단중앙회","title":"2026년도 청년인턴(체험형) 채용안내","type":"체험형","type_source":"고용형태 코드","region":"세종","ncs":"경영.회계.사무,금융.보험","start":"2026-06-02","end":"2026-06-17","url":"https://job.alio.go.kr/recruitview.do?idx=301283","summary":"학력·연령·전공 제한이 없으며 2026년 7월 8일 예정일부터 즉시 근무 가능한 자를 대상으로 합니다. 신용보증재단중앙회 청년인턴 근무경험이 없고 인사규정 결격사유가 없어야 하며, 장애인 제한경쟁의 경우 장애인고용촉진 및 직업재활법에 따른 장애인에 해당해야 합니다. 상세 전형 절차에 대한 정보는 본 공고에 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-06-02"},{"id":"301053","inst":"(재)우체국금융개발원","title":"우체국금융개발원 2026년 6차 공개채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 광주, 전남","ncs":"경영.회계.사무,금융.보험,경비.청소","start":"2026-05-28","end":"2026-06-11","url":"https://job.alio.go.kr/recruitview.do?idx=301053","summary":"전문직(청년인턴) 지원자격은 임용일 기준 만 18세 이상 만 34세 이하인 자이며, 근무기간은 임용일 포함 6개월입니다. 인턴수행기간 종료 후 전환 계획은 없습니다. 자세한 전형 등은 채용공고문을 참고하시기 바랍니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-05-28"},{"id":"299273","inst":"중소기업은행","title":"2026년 하계 IBK기업은행 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남, 제주","ncs":"금융.보험,정보통신","start":"2026-04-23","end":"2026-05-13","url":"https://job.alio.go.kr/recruitview.do?idx=299273","summary":"지원자격은 만 19세 이상 만 34세 이하의 청년으로 학력 및 전공 제한이 없으며, 당행 청년인턴 근무 경험이 없어야 합니다. 근무기간 등 세부 정보가 부족하여 원문 공고를 참고해야 합니다. 전형 절차에 대한 정보는 본 공고에 기재되어 있지 않습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-04-23"},{"id":"299767","inst":"기술보증기금","title":"2026년 상반기 기술보증기금 장애인 청년인턴(체험형) 등 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 울산","ncs":"금융.보험","start":"2026-04-24","end":"2026-05-11","url":"https://job.alio.go.kr/recruitview.do?idx=299767","summary":"기술보증기금에서 장애인 청년인턴(체험형)을 채용하며, 지원자격은 장애인, 청년, 블라인드 채용 기준 등을 충족해야 합니다. 근무지는 서울, 부산, 대구, 울산이며, 전형 및 상세 근무기간 등은 첨부된 공고문을 확인해야 합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-04-24"},{"id":"299371","inst":"예금보험공사","title":"예금보험공사 제21기 KDIC 청년인턴 모집 안내","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무","start":"2026-04-15","end":"2026-04-29","url":"https://job.alio.go.kr/recruitview.do?idx=299371","summary":"예금보험공사에서 제21기 KDIC 청년인턴을 모집한다. 지원자격은 채용 확정 후 즉시 근무 가능하며 공사 결격사유 및 인턴 계약 이력이 없고 고위공직자 등의 가족이 아닌 자이다. 전형 및 근무기간에 대한 정보는 본 공고에 부족하다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-04-15"},{"id":"299023","inst":"한국조폐공사","title":"2026년도 한국조폐공사 체험형인턴(일반·사회형평) 채용공고","type":"체험형","type_source":"공고 제목","region":"서울, 대전, 충남, 경북","ncs":"경영.회계.사무,문화.예술.디자인.방송,영업판매,기계,전기.전자,정보통신,인쇄.목재.가구.공예,농림어업","start":"2026-04-09","end":"2026-04-23","url":"https://job.alio.go.kr/recruitview.do?idx=299023","summary":"학력, 전공, 성별, 연령 제한 없이 임용 즉시 업무 종사 및 근무지 근무가 가능한 자를 대상으로 일반전형 및 사회형평전형으로 나누어 채용합니다. 접수기간은 2026년 4월 9일부터 4월 23일까지이며, 근무기간 및 전형 절차 등 상세 정보는 제공되지 않았습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-04-09"},{"id":"298786","inst":"한국자산관리공사","title":"2026년도 한국자산관리공사 체험형 인턴(1차) 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 경기, 강원, 충북, 충남, 전북, 경북, 경남","ncs":"경영.회계.사무,금융.보험,영업판매,건설","start":"2026-04-02","end":"2026-04-16","url":"https://job.alio.go.kr/recruitview.do?idx=298786","summary":"학력, 전공, 어학 등 제한 없이 만 15세 이상 만 34세 이하의 청년을 대상으로 하는 체험형 인턴 공고입니다. 접수기간은 2026년 4월 2일부터 2026년 4월 16일까지입니다. 근무지는 서울, 부산, 대구 등 전국 각 지역입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-04-02"},{"id":"298665","inst":"한국수출입은행","title":"한국수출입은행 2026년 상반기 청년인턴 채용","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 경기, 충북, 전북, 전남, 경남, 해외","ncs":"경영.회계.사무","start":"2026-03-31","end":"2026-04-14","url":"https://job.alio.go.kr/recruitview.do?idx=298665","summary":"지원자격은 연령, 학력, 병역 등의 공통사항과 본점 장애인, EDCF, 지점 업무일반 및 장애인 부문별 조건이 있으며, 한국수출입은행 청년인턴 근무 경험이 없고 계약기간 동안 전일 근무가 가능한 자여야 합니다. 근무지는 서울, 부산, 대구 등 다양하며, 구체적인 근무기간과 전형 절차에 대한 정보는 본 공고에 부족하여 기재되어 있지 않습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-31"},{"id":"298267","inst":"한국투자공사","title":"한국투자공사 2026년 청년인턴(일반/장애인) 채용","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무,금융.보험,법률.경찰.소방.교도.국방,정보통신","start":"2026-03-20","end":"2026-04-10","url":"https://job.alio.go.kr/recruitview.do?idx=298267","summary":"만 15세 이상 34세 이하의 청년을 대상으로 한국투자공사에서 2026년 청년인턴을 채용합니다. 일반전형은 학력·전공 제한이 없으나 특정 어학요건을 충족해야 하며, 장애인전형은 장애인고용촉진 및 직업재활법에 따른 장애인이 지원할 수 있습니다. 2026년 6월 23일부터 정상 근무가 가능해야 하며 자세한 전형 절차는 공고 정보를 참고하시기 바랍니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-20"},{"id":"298443","inst":"한국무역보험공사","title":"한국무역보험공사 2026년 상반기 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 경기, 충북, 충남","ncs":"경영.회계.사무,금융.보험","start":"2026-03-26","end":"2026-04-09","url":"https://job.alio.go.kr/recruitview.do?idx=298443","summary":"학력, 성별, 전공 제한 없이 만 18세 이상 34세 이하인 자를 대상으로 체험형 청년인턴을 모집합니다. 공사 체험형 청년인턴 근무 경험이 없고 결격사유가 없어야 하며, 2026년 6월 중 전일 근무가 가능해야 합니다. 상세한 전형 및 근무 기간 등에 대한 정보는 본문 내용만으로는 부족합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-26"},{"id":"298185","inst":"한국산업은행","title":"한국산업은행 2026년 1차 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남","ncs":"금융.보험","start":"2026-03-20","end":"2026-04-03","url":"https://job.alio.go.kr/recruitview.do?idx=298185","summary":"만 34세 이하(병역별 연령 상한 적용)의 학력 및 전공 제한 없는 청년을 대상으로 하며, 당행 인턴 근무 경험이 없고 계약기간 중 전일 근무 가능한 자를 지원자격으로 합니다. 접수기간은 2026년 3월 20일부터 2026년 4월 3일까지입니다. 근무지는 전국 주요 지역이며 금융·보험 직무 분야입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-20"},{"id":"298094","inst":"한국장학재단","title":"한국장학재단 2026년 체험형 청년인턴 채용(행정지원(일반), 행정지원(사회형평), 행정지원(장애))","type":"체험형","type_source":"고용형태 코드","region":"서울, 대구","ncs":"사업관리,경영.회계.사무,금융.보험","start":"2026-03-17","end":"2026-03-31","url":"https://job.alio.go.kr/recruitview.do?idx=298094","summary":"한국장학재단에서 2026년 체험형 청년인턴 23명을 채용하며, 학력·성별·전공 제한 없이 임용일자부터 즉시 근무 가능한 만 15세 이상 만 34세 이하 청년이 지원할 수 있습니다. 접수기간은 2026년 3월 17일부터 3월 31일까지이며, 근무지는 서울과 대구입니다. 상세한 전형 절차 등의 정보는 제공되지 않았습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-17"},{"id":"297519","inst":"한국벤처투자","title":"2026년 상반기 한국벤처투자 채용 공고(청년인턴(장애인))","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무","start":"2026-03-09","end":"2026-03-24","url":"https://job.alio.go.kr/recruitview.do?idx=297519","summary":"본 공고는 한국벤처투자의 장애인 청년인턴(체험형) 채용으로, 만 34세 이하의 미취업 장애인을 대상으로 합니다. 근무 시작일은 2026년 5월 26일이며 계약기간 중 전일 근무가 필수입니다. 자세한 전형 절차는 공고 정보에 기재되어 있지 않습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-09"},{"id":"297570","inst":"(재)우체국금융개발원","title":"우체국금융개발원 2026년 4차 공개채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 광주, 대전","ncs":"경영.회계.사무,금융.보험,경비.청소,환경.에너지.안전,연구","start":"2026-03-06","end":"2026-03-20","url":"https://job.alio.go.kr/recruitview.do?idx=297570","summary":"전문직(청년인턴) 지원자격은 임용일 기준 만 18세 이상 만 34세 이하인 자이며, 계약기간은 임용일 포함 6개월이고 인턴수행기간 종료 후 전환 계획은 없습니다. 접수기간은 2026-03-06부터 2026-03-20까지입니다. 전형 등 그 외 상세한 정보는 공고 정보에 부족하여 기재할 수 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-06"},{"id":"297567","inst":"기술보증기금","title":"2026년 상반기 기술보증기금 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남, 제주","ncs":"금융.보험","start":"2026-03-05","end":"2026-03-20","url":"https://job.alio.go.kr/recruitview.do?idx=297567","summary":"지원자격은 마감일 기준 청년, 학력·전공 제한 없는 블라인드 채용, 채용 확정 후 즉시 근무 가능자 등입니다. 근무기간 및 구체적인 전형 절차에 대한 정보는 본 공고에 부족하여 기재할 수 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-03-05"},{"id":"296729","inst":"한국재정정보원","title":"한국재정정보원 2026년도 제1차 채용(체험형 청년인턴-장애)","type":"체험형","type_source":"고용형태 코드","region":"서울","ncs":"경영.회계.사무,정보통신","start":"2026-02-11","end":"2026-02-25","url":"https://job.alio.go.kr/recruitview.do?idx=296729","summary":"지원자격은 장애인고용촉진 및 직업재활법에 따른 장애인, 만 15세 이상 34세 이하, 본원 인턴 경험이 없는 자, 즉시 근무 가능자입니다. 근무기간 및 전형 등 추가 정보는 정보 부족으로 기재할 수 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-02-11"},{"id":"295467","inst":"기술보증기금","title":"2026년 상반기 기술보증기금 장애인 청년인턴(체험형) 등 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 인천, 광주, 대전, 경기","ncs":"금융.보험","start":"2026-01-19","end":"2026-02-03","url":"https://job.alio.go.kr/recruitview.do?idx=295467","summary":"장애인 및 청년 등을 대상으로 하며 성별, 학력, 전공 등의 제한이 없는 블라인드 채용으로 진행됩니다. 접수기간은 2026년 1월 19일부터 2026년 2월 3일까지이며, 상세 전형 절차 등 정보가 부족하여 공고문을 확인해야 합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-01-19"},{"id":"295244","inst":"신용보증기금","title":"2026년도 상반기 신용보증기금 체험형 청년인턴 채용","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남, 제주","ncs":"금융.보험","start":"2026-01-20","end":"2026-02-03","url":"https://job.alio.go.kr/recruitview.do?idx=295244","summary":"지원자격은 학력, 성별, 전공 제한이 없으나 서류접수 마감일 기준 만 18세 이상 34세 이하 청년이며 신용보증기금 청년인턴 근무경험자는 지원할 수 없습니다. 채용일인 2026년 3월 17일(예정)부터 근무 본부점에서 출퇴근 가능한 자여야 합니다. 전형 및 근무기간에 대한 상세 정보는 공고 정보에 부족하여 기재할 수 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-01-20"},{"id":"295719","inst":"(재)우체국금융개발원","title":"우체국금융개발원 2026년 2차 공개채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 광주, 전남","ncs":"경영.회계.사무,금융.보험,경비.청소","start":"2026-01-06","end":"2026-01-20","url":"https://job.alio.go.kr/recruitview.do?idx=295719","summary":"접수기간은 2026년 1월 6일부터 1월 20일까지이며, 고용형태에 청년인턴(체험형)이 포함되어 있습니다. 지원자격은 임용일 기준 만 18세 이상 만 34세 이하인 자 등이며, 인턴 계약기간은 2026년 2월 24일부터 2026년 8월 23일까지 6개월이고 종료 후 전환 계획은 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2026-01-06"},{"id":"294610","inst":"한국주택금융공사","title":"2026년도 상반기 체험형 인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 전남, 경북, 경남, 제주","ncs":"금융.보험","start":"2025-12-31","end":"2026-01-16","url":"https://job.alio.go.kr/recruitview.do?idx=294610","summary":"만 15세 이상 만 34세 이하의 청년을 대상으로 하며, 장애인특별전형이 포함되어 있습니다. 접수기간은 2025년 12월 31일부터 2026년 1월 16일까지이며, 전국 각 근무예정지에서 근무하게 됩니다. 자세한 전형 절차와 근무 기간은 첨부된 채용공고문을 참고해야 합니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2025-12-31"},{"id":"295528","inst":"(재)우체국금융개발원","title":"우체국금융개발원 2026년 1차 공개채용 공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 광주","ncs":"경영.회계.사무,금융.보험,정보통신,연구","start":"2025-12-23","end":"2026-01-06","url":"https://job.alio.go.kr/recruitview.do?idx=295528","summary":"임용일 기준 만 18세 이상 만 34세 이하인 자를 대상으로 하며, 계약기간은 2026년 1월 23일부터 2026년 7월까지 6개월입니다. 인턴수행기간 종료 후 전환 계획이 없으며, 전형 등 기타 세부 정보는 공고 정보가 부족하여 기재할 수 없습니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2025-12-23"},{"id":"293329","inst":"주택도시보증공사","title":"2026년 상반기 주택도시보증공사 체험형 청년인턴 채용공고","type":"체험형","type_source":"고용형태 코드","region":"서울, 부산, 인천, 광주, 대전, 경기, 강원, 충북, 전북, 경남","ncs":"경영.회계.사무,금융.보험","start":"2025-11-27","end":"2025-12-11","url":"https://job.alio.go.kr/recruitview.do?idx=293329","summary":"만 15세 이상 만 34세 이하의 청년을 대상으로 하는 체험형 청년인턴 채용입니다. 접수기간은 2025년 11월 27일부터 2025년 12월 11일까지이며, 입사예정일 이후 즉시 근무 가능하고 공사 체험형 인턴 경험이 없어야 합니다. 근무지는 서울, 부산, 인천 등을 포함한 전국 지역입니다.","check_deadline":"일치","check_type":"일치","ai_flag":false,"date_issue":false,"first_seen":"2025-11-27"}];
+const META = {"generated_at":"2026-12-05 20:39","collect_ok":true,"last_success":"2026-12-05 20:39","filter_ok":true,"soon_days":3,"new_days":7,"ai_note":"성공 0 / 실패 0"};
+
+const SOON = META.soon_days, NEWDAYS = META.new_days, DAY = 86400000;
+const now = new Date();
+const today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const esc = s => (s === null || s === undefined) ? "" : String(s)
+  .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const d0 = s => { const p = s.split("-").map(Number); return new Date(p[0], p[1]-1, p[2]); };
+
+function statusOf(r){
+  if(!r.end) return {k:"unknown", label:"마감일 미정", rank:3};
+  const end = d0(r.end), endTime = new Date(end.getTime() + DAY - 1000);
+  if(r.start && now < d0(r.start)) return {k:"upcoming", label:"접수예정", rank:2};
+  if(now > endTime) return {k:"closed", label:"마감", rank:4};
+  const d = Math.round((end - today0) / DAY);
+  if(d <= SOON) return {k:"soon", label: d === 0 ? "오늘 마감" : "마감임박 D-" + d, rank:0};
+  return {k:"open", label:"접수중 D-" + d, rank:1};
+}
+DATA.forEach(r => {
+  r.st = statusOf(r);
+  r.isNew = r.first_seen ? (today0 - d0(r.first_seen)) / DAY < NEWDAYS : false;
+});
+DATA.sort((a,b) => a.st.rank - b.st.rank ||
+  (a.st.k === "closed" ? (b.end||"").localeCompare(a.end||"") : (a.end||"9999").localeCompare(b.end||"9999")));
+
+const gen = new Date(META.generated_at.replace(" ", "T"));
+document.getElementById("meta").textContent =
+  "데이터 수집: " + META.generated_at + "  ·  상태 계산 기준: 지금(" + now.toLocaleString("ko-KR") + ")";
+const banner = [];
+if(!META.collect_ok) banner.push("오늘 수집에 실패해 마지막으로 성공한 데이터(" + esc(META.last_success) + ")를 보여줍니다.");
+const ageDays = Math.floor((now - gen) / DAY);
+if(ageDays >= 2) banner.push("데이터가 " + ageDays + "일 전 것입니다. 자동 실행이 멈췄는지 확인하세요.");
+if(!META.filter_ok) banner.push("서버의 금융 분야 필터가 작동하지 않아 기관명 패턴으로 대신 걸렀습니다.");
+document.getElementById("banner").innerHTML = banner.map(b => "<div class=\"banner\">" + b + "</div>").join("");
+
+const cnt = k => DATA.filter(r => r.st.k === k).length;
+const cards = [["접수중", cnt("open") + cnt("soon")], ["마감임박 (D-" + SOON + " 이내)", cnt("soon")],
+               ["접수예정", cnt("upcoming")], ["최근 " + NEWDAYS + "일 신규", DATA.filter(r => r.isNew).length]];
+document.getElementById("cards").innerHTML =
+  cards.map(c => "<div class=\"card\"><div class=\"n\">" + c[1] + "</div><div class=\"l\">" + c[0] + "</div></div>").join("");
+
+const insts = [...new Set(DATA.map(r => r.inst))].sort((a,b) => a.localeCompare(b, "ko"));
+document.getElementById("f-inst").innerHTML += insts.map(i => "<option>" + esc(i) + "</option>").join("");
+
+function render(){
+  const fs = document.getElementById("f-status").value, ft = document.getElementById("f-type").value,
+        fi = document.getElementById("f-inst").value, q = document.getElementById("f-q").value.trim(),
+        hide = document.getElementById("f-hide").checked;
+  const rows = DATA.filter(r =>
+    (!fs || r.st.k === fs) &&
+    (!hide || fs === "closed" || r.st.k !== "closed") &&
+    (!ft || (ft === "미상" ? !/체험형|채용형/.test(r.type) : (r.type || "").includes(ft))) &&
+    (!fi || r.inst === fi) &&
+    (!q || (r.title + " " + r.inst).includes(q)));
+  document.getElementById("rows").innerHTML = rows.map(r => {
+    const warn = r.ai_flag ? "<span class=\"warn\" title=\"AI 요약이 원본과 다름: 마감일 " + esc(r.check_deadline) +
+      ", 유형 " + esc(r.check_type) + "\">⚠ 원본과 불일치 · </span>" : "";
+    const sum = r.summary ? warn + esc(r.summary) : "<span class=\"src\">AI 요약 없음</span>";
+    const period = (r.start || "?") + " ~ " + (r.end || "미정") + (r.date_issue ? " <span class=\"warn\">(기간 오류)</span>" : "");
+    return "<tr class=\"" + (r.st.k === "closed" ? "closed" : "") + "\">" +
+      "<td class=\"c-status\"><span class=\"badge b-" + r.st.k + "\">" + esc(r.st.label) + "</span></td>" +
+      "<td class=\"c-inst\">" + esc(r.inst) + "</td>" +
+      "<td class=\"c-title\"><a href=\"" + esc(r.url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(r.title) + "</a>" +
+        (r.isNew ? "<span class=\"new\">NEW</span>" : "") + "</td>" +
+      "<td class=\"c-type\"><span class=\"type\">" + esc(r.type) + "</span><span class=\"src\">" + esc(r.type_source) + "</span></td>" +
+      "<td class=\"c-region\">" + esc(r.region || "-") + "</td>" +
+      "<td class=\"c-period\">" + period + "</td>" +
+      "<td class=\"c-sum sum\"><div class=\"sumtxt\">" + sum + "</div>" +
+        (r.summary ? "<span class=\"tap\">눌러서 펼치기</span>" : "") + "</td></tr>";
+  }).join("");
+  document.getElementById("empty").hidden = rows.length > 0;
+}
+["f-status","f-type","f-inst","f-hide"].forEach(id => document.getElementById(id).addEventListener("change", render));
+document.getElementById("f-q").addEventListener("input", render);
+// 휴대폰: 카드를 누르면 AI 요약 전체를 펼치고 다시 누르면 접는다 (링크를 누른 경우는 제외)
+document.getElementById("rows").addEventListener("click", e => {
+  if (e.target.closest("a")) return;
+  const tr = e.target.closest("tr");
+  if (tr) tr.classList.toggle("open");
+});
+render();
+
+</script>
+<script>
+if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js").catch(function(){}); }
+</script>
+</body></html>
